@@ -1,0 +1,43 @@
+# Repository Coverage (otari)
+
+[Full report](https://htmlpreview.github.io/?https://github.com/mykytanetipa/haystack-core-integrations/blob/python-coverage-comment-action-data-otari/htmlcov/index.html)
+
+| Name                                                                           |    Stmts |     Miss |   Branch |   BrPart |   Cover |   Missing |
+|------------------------------------------------------------------------------- | -------: | -------: | -------: | -------: | ------: | --------: |
+| src/haystack\_integrations/common/otari/utils.py                               |       10 |        0 |        2 |        0 |    100% |           |
+| src/haystack\_integrations/components/embedders/otari/document\_embedder.py    |       82 |        5 |       20 |        2 |     93% |170, 230, 236-238 |
+| src/haystack\_integrations/components/embedders/otari/text\_embedder.py        |       21 |        0 |        4 |        0 |    100% |           |
+| src/haystack\_integrations/components/generators/otari/chat/chat\_generator.py |      157 |        8 |       50 |        5 |     94% |54, 70, 299, 389, 478, 540-545 |
+| src/haystack\_integrations/components/rankers/otari/ranker.py                  |       90 |        1 |       22 |        1 |     98% |       236 |
+| **TOTAL**                                                                      |  **360** |   **14** |   **98** |    **8** | **95%** |           |
+
+
+## Setup coverage badge
+
+Below are examples of the badges you can use in your main branch `README` file.
+
+### Direct image
+
+[![Coverage badge](https://raw.githubusercontent.com/mykytanetipa/haystack-core-integrations/python-coverage-comment-action-data-otari/badge.svg)](https://htmlpreview.github.io/?https://github.com/mykytanetipa/haystack-core-integrations/blob/python-coverage-comment-action-data-otari/htmlcov/index.html)
+
+This is the one to use if your repository is private or if you don't want to customize anything.
+
+### [Shields.io](https://shields.io) Json Endpoint
+
+[![Coverage badge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/mykytanetipa/haystack-core-integrations/python-coverage-comment-action-data-otari/endpoint.json)](https://htmlpreview.github.io/?https://github.com/mykytanetipa/haystack-core-integrations/blob/python-coverage-comment-action-data-otari/htmlcov/index.html)
+
+Using this one will allow you to [customize](https://shields.io/endpoint) the look of your badge.
+It won't work with private repositories. It won't be refreshed more than once per five minutes.
+
+### [Shields.io](https://shields.io) Dynamic Badge
+
+[![Coverage badge](https://img.shields.io/badge/dynamic/json?color=brightgreen&label=coverage&query=%24.message&url=https%3A%2F%2Fraw.githubusercontent.com%2Fmykytanetipa%2Fhaystack-core-integrations%2Fpython-coverage-comment-action-data-otari%2Fendpoint.json)](https://htmlpreview.github.io/?https://github.com/mykytanetipa/haystack-core-integrations/blob/python-coverage-comment-action-data-otari/htmlcov/index.html)
+
+This one will always be the same color. It won't work for private repos. I'm not even sure why we included it.
+
+## What is that?
+
+This branch is part of the
+[python-coverage-comment-action](https://github.com/marketplace/actions/python-coverage-comment)
+GitHub Action. All the files in this branch are automatically generated and may be
+overwritten at any moment.
