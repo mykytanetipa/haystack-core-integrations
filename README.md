@@ -1,0 +1,42 @@
+# Repository Coverage (mariadb)
+
+[Full report](https://htmlpreview.github.io/?https://github.com/mykytanetipa/haystack-core-integrations/blob/python-coverage-comment-action-data-mariadb/htmlcov/index.html)
+
+| Name                                                                             |    Stmts |     Miss |   Branch |   BrPart |   Cover |   Missing |
+|--------------------------------------------------------------------------------- | -------: | -------: | -------: | -------: | ------: | --------: |
+| src/haystack\_integrations/components/retrievers/mariadb/embedding\_retriever.py |       30 |        0 |        4 |        1 |     97% |   83-\>85 |
+| src/haystack\_integrations/components/retrievers/mariadb/keyword\_retriever.py   |       29 |        0 |        4 |        1 |     97% |   79-\>81 |
+| src/haystack\_integrations/document\_stores/mariadb/document\_store.py           |      232 |        9 |       54 |        8 |     93% |215-216, 234-237, 241, 264, 270-\>276, 276-\>282, 292-293, 433-\>438, 457-\>459, 482-\>486, 529-\>532, 536-\>539 |
+| src/haystack\_integrations/document\_stores/mariadb/filters.py                   |      145 |       20 |       68 |        9 |     86% |40-41, 43-44, 65-66, 75-76, 78-79, 118, 137, 147-148, 157-158, 174-175, 205-206 |
+| **TOTAL**                                                                        |  **436** |   **29** |  **130** |   **19** | **91%** |           |
+
+
+## Setup coverage badge
+
+Below are examples of the badges you can use in your main branch `README` file.
+
+### Direct image
+
+[![Coverage badge](https://raw.githubusercontent.com/mykytanetipa/haystack-core-integrations/python-coverage-comment-action-data-mariadb/badge.svg)](https://htmlpreview.github.io/?https://github.com/mykytanetipa/haystack-core-integrations/blob/python-coverage-comment-action-data-mariadb/htmlcov/index.html)
+
+This is the one to use if your repository is private or if you don't want to customize anything.
+
+### [Shields.io](https://shields.io) Json Endpoint
+
+[![Coverage badge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/mykytanetipa/haystack-core-integrations/python-coverage-comment-action-data-mariadb/endpoint.json)](https://htmlpreview.github.io/?https://github.com/mykytanetipa/haystack-core-integrations/blob/python-coverage-comment-action-data-mariadb/htmlcov/index.html)
+
+Using this one will allow you to [customize](https://shields.io/endpoint) the look of your badge.
+It won't work with private repositories. It won't be refreshed more than once per five minutes.
+
+### [Shields.io](https://shields.io) Dynamic Badge
+
+[![Coverage badge](https://img.shields.io/badge/dynamic/json?color=brightgreen&label=coverage&query=%24.message&url=https%3A%2F%2Fraw.githubusercontent.com%2Fmykytanetipa%2Fhaystack-core-integrations%2Fpython-coverage-comment-action-data-mariadb%2Fendpoint.json)](https://htmlpreview.github.io/?https://github.com/mykytanetipa/haystack-core-integrations/blob/python-coverage-comment-action-data-mariadb/htmlcov/index.html)
+
+This one will always be the same color. It won't work for private repos. I'm not even sure why we included it.
+
+## What is that?
+
+This branch is part of the
+[python-coverage-comment-action](https://github.com/marketplace/actions/python-coverage-comment)
+GitHub Action. All the files in this branch are automatically generated and may be
+overwritten at any moment.
